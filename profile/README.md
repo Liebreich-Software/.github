@@ -9,20 +9,26 @@
 
 ---
 
-## 1. Public Remote MCP Server & Zero-Dep CLI (`12` Deterministic Tools)
-Connect Claude Code, Cursor, VS Code, Windsurf, or terminal pipelines directly to **`https://liebreichsoftware.com/mcp`** (Official MCP Registry: `com.liebreichsoftware/compliance@1.3.0`) with zero signup — or provision a **€19 Prepaid Agent Wallet (500 Pro calls = €0.038/call, never expires, 120 req/min)**:
+## 1. Public Remote MCP Server, Python SDK & Zero-Dep CLI (`12` Deterministic Tools + Ed25519 Proofs)
+Connect Claude Code, Cursor, VS Code, Windsurf, Python AI agents (**OpenAI Agents SDK, Anthropic Claude, LangChain/LangGraph, CrewAI**), or terminal pipelines directly to **`https://liebreichsoftware.com/mcp`** (Official MCP Registry: `com.liebreichsoftware/compliance@1.3.1`) with zero signup — or provision a **€19 Prepaid Agent Wallet (500 Pro calls = €0.038/call, never expires, 120 req/min)**. Every compliance & enrichment payload carries a deterministic **Ed25519 cryptographic attestation** verifiable offline against [`/.well-known/jwks.json`](https://liebreichsoftware.com/.well-known/jwks.json) or interactively at [`/verify/`](https://liebreichsoftware.com/verify/):
 
 ```bash
+# Official Zero-Bloat Python SDK + AI Agent Tool Adapters (OpenAI / Anthropic / LangChain / CrewAI)
+pip install git+https://github.com/Liebreich-Software/liebreich-python.git
+liebreich enrich stripe.com
+
 # Connect Remote MCP (Claude Code)
 claude mcp add --transport http liebreich https://liebreichsoftware.com/mcp
 
-# Or run directly from terminal (zero install, Node 18+)
+# Or run directly from terminal (zero install, Node 18+) + offline Ed25519 proof verification
 npx -y github:Liebreich-Software/liebreich-mcp-compliance enrich stripe.com
-npx -y github:Liebreich-Software/liebreich-mcp-compliance audit https://example.com
+npx -y github:Liebreich-Software/liebreich-mcp-compliance audit https://example.com --json > report.json
+npx -y github:Liebreich-Software/liebreich-mcp-compliance verify ./report.json --offline
 ```
 
-- **MCP Server + CLI Bridge:** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
-- **CI/CD GitHub Action Gate:** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
+- **Official Python SDK & Agent Tools (`v1.0.0`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
+- **MCP Server + Node CLI + Ed25519 Verifier (`v1.3.1`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
+- **CI/CD GitHub Action Gate (`v1.1.0` — Ed25519 Proof Artifacts):** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
 - **Open Research Datasets (190 Audited German Corporations & Banks, CC-BY-4.0):** [`Liebreich-Software/german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks)
 
 ---
