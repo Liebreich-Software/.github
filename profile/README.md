@@ -14,16 +14,16 @@ Connect Claude Code, Cursor, VS Code, Windsurf, Python AI agents (**OpenAI Agent
 
 ```bash
 # Official Zero-Bloat Python SDK + AI Agent Tool Adapters (OpenAI / Anthropic / LangChain / CrewAI)
-pip install git+https://github.com/Liebreich-Software/liebreich-python.git
+pip install liebreich
 liebreich enrich stripe.com
 
 # Connect Remote MCP (Claude Code)
 claude mcp add --transport http liebreich https://liebreichsoftware.com/mcp
 
 # Or run directly from terminal (zero install, Node 18+) + offline Ed25519 proof verification
-npx -y github:Liebreich-Software/liebreich-mcp-compliance enrich stripe.com
-npx -y github:Liebreich-Software/liebreich-mcp-compliance audit https://example.com --json > report.json
-npx -y github:Liebreich-Software/liebreich-mcp-compliance verify ./report.json --offline
+npx -y liebreich-mcp-compliance enrich stripe.com
+npx -y liebreich-mcp-compliance audit https://example.com --json > report.json
+npx -y liebreich-mcp-compliance verify ./report.json --offline
 ```
 
 - **Official Python SDK & Agent Tools (`v1.0.0`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
