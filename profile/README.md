@@ -1,11 +1,33 @@
 # Liebreich Software
 
-**Independent German B2B Compliance & Security Engineering Studio**  
-🌐 [liebreichsoftware.com](https://liebreichsoftware.com) · 🇩🇪 [DACH Portal (/de/)](https://liebreichsoftware.com/de/) · 🛒 [Apify Store](https://apify.com/liebreich-software)
+**Independent German B2B Enrichment, Compliance & Zero-Egress Security Engineering Studio**  
+🌐 [liebreichsoftware.com](https://liebreichsoftware.com) · 🤖 [For AI Agents & MCP (/agents/)](https://liebreichsoftware.com/agents/) · 🇩🇪 [DACH Portal (/de/)](https://liebreichsoftware.com/de/) · 💳 [Instant Pricing](https://liebreichsoftware.com/pricing/) · 🛒 [Apify Store (9/9 Live)](https://apify.com/liebreich-software)
+
+[![Install MCP Server in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=liebreich&config=eyJ1cmwiOiJodHRwczovL2xpZWJyZWljaHNvZnR3YXJlLmNvbS9tY3AifQ==)
+[![WCAG 2.2 AA · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?domain=liebreichsoftware.com&kind=bfsg)](https://liebreichsoftware.com/verify/?domain=liebreichsoftware.com)
+[![Cyber Hygiene · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?domain=liebreichsoftware.com&kind=cyber)](https://liebreichsoftware.com/verify/?domain=liebreichsoftware.com)
 
 ---
 
-## 1. Zero-Egress Atlassian Forge Suite (`Runs on Atlassian`)
+## 1. Public Remote MCP Server & Zero-Dep CLI (`12` Deterministic Tools)
+Connect Claude Code, Cursor, VS Code, Windsurf, or terminal pipelines directly to **`https://liebreichsoftware.com/mcp`** (Official MCP Registry: `com.liebreichsoftware/compliance@1.3.0`) with zero signup — or provision a **€19 Prepaid Agent Wallet (500 Pro calls = €0.038/call, never expires, 120 req/min)**:
+
+```bash
+# Connect Remote MCP (Claude Code)
+claude mcp add --transport http liebreich https://liebreichsoftware.com/mcp
+
+# Or run directly from terminal (zero install, Node 18+)
+npx -y github:Liebreich-Software/liebreich-mcp-compliance enrich stripe.com
+npx -y github:Liebreich-Software/liebreich-mcp-compliance audit https://example.com
+```
+
+- **MCP Server + CLI Bridge:** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
+- **CI/CD GitHub Action Gate:** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
+- **Open Research Datasets (190 Audited German Corporations & Banks, CC-BY-4.0):** [`Liebreich-Software/german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks)
+
+---
+
+## 2. Zero-Egress Atlassian Forge Suite (`Runs on Atlassian`)
 Eight native Jira, JSM, and Confluence Cloud apps with **0 bytes external data egress**, inherited cloud data residency, SHA-256 sealed OWASP-hardened CSV auditor exports, and **Free evaluation for 1–10 users**:
 
 | App | Platform | Focus |
@@ -21,11 +43,13 @@ Eight native Jira, JSM, and Confluence Cloud apps with **0 bytes external data e
 
 ---
 
-## 2. Deterministic Pay-Per-Event B2B APIs & MCP Servers (`8/8 Live on Apify`)
-All eight APIs work via REST, **Model Context Protocol (`https://mcp.apify.com/`)**, Claude Desktop, Cursor, Clay, Make, and our official [`n8n-nodes-liebreich`](https://github.com/Liebreich-Software/n8n-nodes-liebreich) community node:
+## 3. Pay-Per-Event Apify Store Portfolio (`9/9 Public`) & n8n Node
+All nine APIs work directly via REST/MCP on `liebreichsoftware.com`, via Apify Store, or via our official [`n8n-nodes-liebreich`](https://www.npmjs.com/package/n8n-nodes-liebreich) community node:
 
-| API Actor | Output & Official Sources | Pay-Per-Event Price | Free Browser Demo |
+| Engine / Actor | Output & Official Sources | Apify Pay-Per-Event | Free Live Web Tool |
 |---|---|---|---|
+| [**Company Enrich (4-in-1)**](https://liebreichsoftware.com/tools/b2b-company-enrichment/) | 75+ tech stack, GLEIF LEI/VAT, executives/contacts & live Greenhouse/Lever/Ashby/SmartRecruiters hiring velocity | `€0.038 / call` (€19 Wallet) | [Live Enricher](https://liebreichsoftware.com/tools/b2b-company-enrichment/) |
+| [**PrivacyGuard**](https://apify.com/liebreich-software/privacyguard-gdpr-cookie-fonts-auditor) | EU GDPR / German DSGVO & § 25 TDDDG pre-consent cookies, remote Google Fonts & US trackers | `$0.02 / URL` | [Live Scanner](https://liebreichsoftware.com/tools/de/dsgvo-tracker-check/) |
 | [**VendorPulse**](https://apify.com/liebreich-software/vendorpulse-nis2-dora-supplier-kyb-audit) | 4-layer NIS2 & EU DORA supplier KYB + cyber risk dossier (SHA-256 sealed) | `$0.15 / dossier` | [Live Demo](https://liebreichsoftware.com/tools/nis2-supplier-check/) |
 | [**DomainTrust**](https://apify.com/liebreich-software/domaintrust-b2b-security-rdap-mcp) | RDAP, SPF/DMARC/CAA, TLS, security headers & 75+ B2B tech signals | `$0.05 / domain` | [Live Demo](https://liebreichsoftware.com/tools/domain-audit/) |
 | [**TenderPulse**](https://apify.com/liebreich-software/tenderpulse-eu-dach-procurement-ai) | Pan-EU TED v3 & German DÖE public tenders with K.O. & match scoring | `$0.04 / tender` | [Daily Radar](https://liebreichsoftware.com/radar/) |
@@ -33,7 +57,7 @@ All eight APIs work via REST, **Model Context Protocol (`https://mcp.apify.com/`
 | [**ImprintPulse**](https://apify.com/liebreich-software/imprintpulse-dach-impressum-extractor) | DACH Impressum (§ 5 DDG / ECG), CEO, VAT & Handelsregister extractor | `$0.015 / company` | [Live Demo](https://liebreichsoftware.com/tools/impressum-check/) |
 | [**VatPulse**](https://apify.com/liebreich-software/vatpulse-eu-vies-vat-lei-kyb-verifier) | Official EU Commission VIES VAT (§ 6a UStG) & GLEIF LEI (EU DORA RoI) | `$0.01 / entity` | [Live Demo](https://liebreichsoftware.com/tools/vat-lei-check/) |
 | [**SecPulse**](https://apify.com/liebreich-software/secpulse-cve-epss-cisa-kev-enricher) | Official CISA KEV, FIRST EPSS & NIST NVD CVE priority triage | `$0.008 / CVE` | [Live Demo](https://liebreichsoftware.com/tools/cve-triage/) |
-| [**ATSPulse**](https://apify.com/liebreich-software/atspulse-multi-ats-hiring-signals) | Public Greenhouse, Lever, Ashby & SmartRecruiters jobs & signals | `$0.002 / job` | [MCP Docs](https://liebreichsoftware.com/integrations.html) |
+| [**ATSPulse**](https://apify.com/liebreich-software/atspulse-multi-ats-hiring-signals) | Public Greenhouse, Lever, Ashby & SmartRecruiters jobs & hiring velocity | `$0.002 / job` | [Live Enricher](https://liebreichsoftware.com/tools/b2b-company-enrichment/) |
 
 ---
 
