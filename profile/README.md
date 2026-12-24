@@ -64,6 +64,7 @@ All nine APIs work directly via REST/MCP on `liebreichsoftware.com`, via Apify S
 | [**VatPulse**](https://apify.com/liebreich-software/vatpulse-eu-vies-vat-lei-kyb-verifier) | Official EU Commission VIES VAT (§ 6a UStG) & GLEIF LEI (EU DORA RoI) | `$0.01 / entity` | [Live Demo](https://liebreichsoftware.com/tools/vat-lei-check/) |
 | [**SecPulse**](https://apify.com/liebreich-software/secpulse-cve-epss-cisa-kev-enricher) | Official CISA KEV, FIRST EPSS & NIST NVD CVE priority triage | `$0.008 / CVE` | [Live Demo](https://liebreichsoftware.com/tools/cve-triage/) |
 | [**ATSPulse**](https://apify.com/liebreich-software/atspulse-multi-ats-hiring-signals) | Public Greenhouse, Lever, Ashby & SmartRecruiters jobs & hiring velocity | `$0.002 / job` | [Live Enricher](https://liebreichsoftware.com/tools/b2b-company-enrichment/) |
+| [**XRechnung & ZUGFeRD (EN 16931)**](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) | German B2B e-invoicing mandate (`2027-01-01`): XRechnung 3.0 (UBL/CII) & ZUGFeRD/Factur-X validator — RAM-only or [100% browser-local offline](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/) | Free / `REST & MCP` | [Live Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) |
 
 ---
 
