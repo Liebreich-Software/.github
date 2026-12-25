@@ -28,6 +28,7 @@ npx -y liebreich-mcp-compliance verify ./report.json --offline
 
 - **Official Python SDK & Agent Tools (`v1.0.0`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
 - **MCP Server + Node CLI + Ed25519 Verifier (`v1.3.1`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
+- **Zero-Egress XRechnung 3.0 & EN 16931 CI/CD GitHub Action (`v1.0.0` — `01.01.2027` German E-Invoice Mandate Ready, SARIF 2.1.0):** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action)
 - **CI/CD GitHub Action Gate (`v1.1.0` — Ed25519 Proof Artifacts):** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
 - **Open Research Datasets (190 Audited German Corporations & Banks, CC-BY-4.0):** [`Liebreich-Software/german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks)
 
@@ -50,13 +51,14 @@ Nineteen native Jira, JSM, and Confluence Cloud apps with **0 bytes external dat
 
 ---
 
-## 2b. Zero-Egress JetBrains Marketplace IDE Plugins (`4` Live) & 01.01.2027 E-Invoice Validator
+## 2b. Zero-Egress JetBrains Marketplace IDE Plugins (`5` Live) & 01.01.2027 E-Invoice Validator
 Catch German/EU compliance issues directly inside IntelliJ IDEA, WebStorm, PhpStorm, PyCharm & Rider — 100 % offline, zero telemetry:
 
 - **[XRechnung 3.0 & ZUGFeRD Validator Lite (FREE)](https://plugins.jetbrains.com/plugin/37588-xrechnung-3-0-zugferd-validator-lite)** · **[Pro Live Validator](https://plugins.jetbrains.com/plugin/37131-xrechnung-3-0-zugferd-en-16931-live-validator)** — Offline EN 16931 / BR-DE-15 / IBAN / BigInt sum checks for the `01.01.2027` German B2B e-invoice mandate
 - **[BFSG & WCAG 2.2 AA Live Guard](https://plugins.jetbrains.com/plugin/37130-bfsg-wcag-2-2-aa-live-guard)** — Live accessibility & § 14 BFSG inspection inside your IDE
+- **[NIS2 & DORA Live Compliance Guard](https://plugins.jetbrains.com/plugin/37721-nis2--dora-live-compliance-guard)** — Offline NIS2 (§ 30 BSIG) & EU DORA compliance checks in your IDE
 - **[ZeroLeak Secret & PII Guard](https://plugins.jetbrains.com/plugin/37129-zeroleak-secret-pii-guard)** — Offline secret, token & GDPR PII scanner
-- **Browser Validators & 48h Sample Fix:** [Offline XRechnung/ZUGFeRD Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/) · [RAM XML/PDF Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [48h E-Invoice Sample Fix + KoSIT Report (€390 final, § 19 UStG)](https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390#rechnungskauf-anfrage)
+- **CI/CD Action, Browser Validators & 48h Sample Fix:** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action) · [XRechnung Error Code Rescue Hub](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [Offline Browser Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/) · [RAM XML/PDF Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [48h E-Invoice Sample Fix + KoSIT Report (€390 final, § 19 UStG)](https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390#rechnungskauf-anfrage)
 
 ---
 
