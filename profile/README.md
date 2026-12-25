@@ -33,19 +33,30 @@ npx -y liebreich-mcp-compliance verify ./report.json --offline
 
 ---
 
-## 2. Zero-Egress Atlassian Forge Suite (`Runs on Atlassian`)
-Eight native Jira, JSM, and Confluence Cloud apps with **0 bytes external data egress**, inherited cloud data residency, SHA-256 sealed OWASP-hardened CSV auditor exports, and **Free evaluation for 1–10 users**:
+## 2. Zero-Egress Atlassian Forge Suite (`19` Live Apps · `Runs on Atlassian`)
+Nineteen native Jira, JSM, and Confluence Cloud apps with **0 bytes external data egress**, inherited cloud data residency, SHA-256 sealed OWASP-hardened CSV auditor exports, and **Free evaluation for 1–10 users** — [view full catalog](https://liebreichsoftware.com/apps/):
 
-| App | Platform | Focus |
-|---|---|---|
-| **PolicyGate ISO** | Confluence Cloud | Document control, approvals, version-bound Read & Understood confirmations |
-| **ZeroLeak DLP** | Confluence Cloud | Zero-plaintext secret & PII scanning (AWS/GitHub/Stripe keys, IBAN, cards, Steuer-ID) |
-| **ZeroLeak DLP for Jira** | Jira & JSM | Dedicated ticket & comment DLP with daily watchdog scans & masked CISO exports |
-| **SLA Pulse** | Jira & JSM | Cross-project SLA/OLA timers, business calendars & proactive breach prediction |
-| **RiskVault ISO** | Jira Cloud | 5×5 inherent vs. residual risk register for ISO 27001, EU DORA & SOC 2 |
-| **ChangeGate CAB** | Jira Cloud | Segregation of duties, freeze windows, break-glass evidence & PIR tracking |
-| **AccessAudit ISO** | Jira Cloud | Quarterly User Access Reviews (UAR), privilege drift & self-cert blocking |
-| **CyclePulse** | Jira & JSM | Time-in-status, P50/P85/P95 cycle-time percentiles & bottleneck analytics |
+| App | Platform | Focus | Atlassian Marketplace |
+|---|---|---|---|
+| **DORA Resilience Copilot** | Jira & Confluence | EU DORA (2022/2554) & NIS2 Art. 19 incident clocks, Art. 28/30 RoI & 4th-party SPOFs | [Install](https://marketplace.atlassian.com/apps/1070319970/dora-resilience-copilot-eu-dora-nis2-ict-risk-engine) |
+| **AIActVault** | Confluence Cloud | EU AI Act (2024/1689) system register, Art. 5/6 risk lattice & Art. 27 FRIA evidence | [Install](https://marketplace.atlassian.com/apps/3301040444/aiactvault-eu-ai-act-register-art-27-fria-evidence) |
+| **VendorGate DORA** | Jira Cloud | Zero-egress EU DORA Art. 28 ICT Register of Information (RoI) & NIS2 supplier risk | [Install](https://marketplace.atlassian.com/apps/2516707630/vendorgate-dora-zero-egress-ict-register-roi-nis2) |
+| **PolicyTruth** | Confluence Cloud | ISO 27001, SOC 2 & EU DORA policy conflict guard & fail-closed evidence | [Install](https://marketplace.atlassian.com/apps/2932562207/policytruth-iso-27001-soc-2-policy-governance-guard) |
+| **PolicyGate ISO** | Confluence Cloud | Document control, approvals, version-bound Read & Understood confirmations | [Install](https://marketplace.atlassian.com/apps/2670390759/policygate-iso-27001-document-control-soc-2-read-sign-off) |
+| **ReleaseProof** | Jira Cloud | Deterministic SOC 2, ISO 27001 & EU DORA Go/No-Go release readiness evidence | [Install](https://marketplace.atlassian.com/apps/1019104543/releaseproof-soc-2-iso-27001-eu-dora-release-evidence) |
+| **ZeroLeak DLP (Confluence & Jira)** | Confluence & Jira | Zero-plaintext secret & GDPR PII scanner (AWS/GitHub/Stripe keys, IBAN, cards) | [Confluence](https://marketplace.atlassian.com/apps/4030963331/zeroleak-dlp-secret-pii-scanner-for-gdpr-iso-27001) · [Jira](https://marketplace.atlassian.com/apps/462330006/zeroleak-dlp-gdpr-iso-27001-secret-scanner-for-jira) |
+| **RiskVault ISO / ChangeGate CAB / AccessAudit** | Jira Cloud | 5×5 DORA/ISO risk register, CAB approvals & quarterly User Access Reviews | [RiskVault](https://marketplace.atlassian.com/apps/4263322787/riskvault-iso-27001-zero-egress-risk-register-for-eu-dora) · [ChangeGate](https://marketplace.atlassian.com/apps/3491953994/changegate-cab-soc-2-iso-27001-eu-dora-change-approvals) · [AccessAudit](https://marketplace.atlassian.com/apps/3995692856/accessaudit-iso-27001-soc-2-eu-dora-user-access-reviews) |
+| **CheckGate DoD / SLA Pulse / CyclePulse / +6** | Jira & Confluence | Smart DoD checklists, SLA/OLA timers, Cycle Time, Release Freeze, CMDB & AI Hygiene | [All 19 Apps](https://liebreichsoftware.com/apps/) |
+
+---
+
+## 2b. Zero-Egress JetBrains Marketplace IDE Plugins (`4` Live) & 01.01.2027 E-Invoice Validator
+Catch German/EU compliance issues directly inside IntelliJ IDEA, WebStorm, PhpStorm, PyCharm & Rider — 100 % offline, zero telemetry:
+
+- **[XRechnung 3.0 & ZUGFeRD Validator Lite (FREE)](https://plugins.jetbrains.com/plugin/37588-xrechnung-3-0-zugferd-validator-lite)** · **[Pro Live Validator](https://plugins.jetbrains.com/plugin/37131-xrechnung-3-0-zugferd-en-16931-live-validator)** — Offline EN 16931 / BR-DE-15 / IBAN / BigInt sum checks for the `01.01.2027` German B2B e-invoice mandate
+- **[BFSG & WCAG 2.2 AA Live Guard](https://plugins.jetbrains.com/plugin/37130-bfsg-wcag-2-2-aa-live-guard)** — Live accessibility & § 14 BFSG inspection inside your IDE
+- **[ZeroLeak Secret & PII Guard](https://plugins.jetbrains.com/plugin/37129-zeroleak-secret-pii-guard)** — Offline secret, token & GDPR PII scanner
+- **Browser Validators & 48h Sample Fix:** [Offline XRechnung/ZUGFeRD Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/) · [RAM XML/PDF Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [48h E-Invoice Sample Fix + KoSIT Report (€390 final, § 19 UStG)](https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390#rechnungskauf-anfrage)
 
 ---
 
