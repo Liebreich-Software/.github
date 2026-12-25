@@ -31,6 +31,8 @@ npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml   # 100% offline E
 - **Official Python SDK & Agent Tools (`v1.1.0` — offline `liebreich xrechnung-local`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
 - **MCP Server + Node CLI + Ed25519 Verifier (`v1.4.0` — offline `xrechnung-en16931-check`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
 - **Zero-Egress XRechnung 3.0 & EN 16931 CI/CD GitHub Action (`v1.1.0` — Sticky PR Badge, `01.01.2027` Mandate Ready, SARIF 2.1.0):** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action)
+- **Standalone Zero-Egress XRechnung / ZUGFeRD CLI (`v1.0.0` — 0 deps, BigInt cents, SARIF 2.1.0 & JUnit XML):** [`Liebreich-Software/xrechnung-cli`](https://github.com/Liebreich-Software/xrechnung-cli) (`npx -y github:Liebreich-Software/xrechnung-cli ./invoice.xml`)
+- **VS Code / Cursor / Windsurf Zero-Egress Compliance Extensions (`3` `.vsix` — XRechnung 2027, BFSG/WCAG 2.2 AA, NIS2/DORA):** [`Liebreich-Software/vscode-eu-compliance-extensions`](https://github.com/Liebreich-Software/vscode-eu-compliance-extensions)
 - **CI/CD GitHub Action Gate (`v1.3.0` — Ed25519 Proof Artifacts):** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
 - **Open Research Datasets (190 Audited German Corporations & Banks, CC-BY-4.0):** [`Liebreich-Software/german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks)
 
