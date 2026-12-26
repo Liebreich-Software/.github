@@ -1,12 +1,22 @@
 # Liebreich Software
 
 **Independent German B2B Enrichment, Compliance & Zero-Egress Security Engineering Studio**  
-🌐 [liebreichsoftware.com](https://liebreichsoftware.com) · 🤖 [For AI Agents & MCP (/agents/)](https://liebreichsoftware.com/agents/) · 🇩🇪 [DACH Portal (/de/)](https://liebreichsoftware.com/de/) · 💳 [Instant Pricing](https://liebreichsoftware.com/pricing/) · 🛒 [Apify Store (11/11 Live)](https://apify.com/liebreich-software)
+🌐 [liebreichsoftware.com](https://liebreichsoftware.com) · 🤖 [For AI Agents & MCP (/agents/)](https://liebreichsoftware.com/agents/) · 🇩🇪 [DACH Portal (/de/)](https://liebreichsoftware.com/de/) · 💳 [Instant Pricing](https://liebreichsoftware.com/pricing/) · 🛒 [Apify Store (11/11 Public)](https://apify.com/liebreich-software)
 🧾 [Free KoSIT v1.6.3 Browser Auto-Fix (6 MB PDF / 2 MB XML · 26 Rules)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [19 € Single-Error Diagnosis (0 Upload · § 19 UStG)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung) · [390 € 48h-Fix (bis zu 5 Dateien · § 19 UStG)](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · 🔄 [Atlassian Connect EOS `31.01.2027` Hub](https://liebreichsoftware.com/atlassian-connect-eos-migration/) · 🤝 [20% Atlassian Partner Hub](https://liebreichsoftware.com/de/partner/atlassian/) · 🛡️ [Trust Center](https://liebreichsoftware.com/trust/)
 
 [![Install MCP Server in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=liebreich&config=eyJ1cmwiOiJodHRwczovL2xpZWJyZWljaHNvZnR3YXJlLmNvbS9tY3AifQ==)
 [![WCAG 2.2 AA · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?domain=liebreichsoftware.com&kind=bfsg)](https://liebreichsoftware.com/verify/?domain=liebreichsoftware.com)
 [![Cyber Hygiene · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?domain=liebreichsoftware.com&kind=cyber)](https://liebreichsoftware.com/verify/?domain=liebreichsoftware.com)
+
+---
+
+### Live Highlights (`2026-12-26` · Zero-Egress · `§ 19 UStG` Final Prices)
+| Ecosystem | Live Product | Direct Link |
+|---|---|---|
+| **German E-Rechnung `01.01.2027`** | Free KoSIT v1.6.3 Browser Auto-Fix (`6 MB PDF / 2 MB XML`) + **`33` Error-Code & ERP Rescue Checkers** (`DATEV`, `Lexware`, `sevDesk`, `BR-CO-10`, `BR-DE-15/17/23`) | [Try Free](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [33 Rescue Tools](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [19 € Single-Error](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung) · [390 € 48h-Fix](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · [199 €/Mo CI Gate](https://liebreichsoftware.com/de/e-rechnung-release-gate/portal/) |
+| **Atlassian Forge (`19/19` Live)** | `Runs on Atlassian`, `0` External Egress, `18/19 Free ≤ 10u` (`CyclePulse`: 30d Trial) · Connect EOS `31.01.2027` | [19/19 Browser Sandboxes](https://liebreichsoftware.com/demo/) · [A4 CISO Sheet](https://liebreichsoftware.com/de/atlassian-freigabe/) · [20% Partner Calc](https://liebreichsoftware.com/partner/atlassian/#partner-rechner) · [Connect EOS Matrix](https://liebreichsoftware.com/apps/connect-eos-2027-forge-migration/) |
+| **JetBrains IDE (`7/7` `v2027.1.1`)** | Zero-Egress `ZeroLeak`, `BFSG/WCAG 2.2`, `XRechnung 3.0.2`, `NIS2/DORA` (Pro + Free Lite) | [All 7 Plugins](https://liebreichsoftware.com/apps/jetbrains/) |
+| **MCP / npm / PyPI / Trust** | `liebreich-mcp-compliance@1.4.6` (`14` tools) · `liebreich==1.1.5` · VPAT 2.5 · Live Status | [Agents & MCP](https://liebreichsoftware.com/agents/) · [VPAT 2.5](https://liebreichsoftware.com/trust/vpat/) · [Status](https://liebreichsoftware.com/status/) |
 
 ---
 
