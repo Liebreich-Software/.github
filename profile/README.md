@@ -2,7 +2,7 @@
 
 **Independent German B2B Enrichment, Compliance & Zero-Egress Security Engineering Studio**  
 🌐 [liebreichsoftware.com](https://liebreichsoftware.com) · 🤖 [For AI Agents & MCP (/agents/)](https://liebreichsoftware.com/agents/) · 🇩🇪 [DACH Portal (/de/)](https://liebreichsoftware.com/de/) · 💳 [Instant Pricing](https://liebreichsoftware.com/pricing/) · 🛒 [Apify Store (11/11 Live)](https://apify.com/liebreich-software)
-🧾 [Free XRechnung Validator + **19 € KoSIT Validator Report (`XRechnung 3.0.2`)** (§ 19 UStG)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · 🔄 [Atlassian Connect EOS `31.01.2027` Hub](https://liebreichsoftware.com/atlassian-connect-eos-migration/) · 🤝 [20% Atlassian Partner Hub](https://liebreichsoftware.com/de/partner/atlassian/) · 🛡️ [Trust Center](https://liebreichsoftware.com/trust/)
+🧾 [Free KoSIT v1.6.3 Browser Auto-Fix (6 MB PDF / 2 MB XML · 26 Rules)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [19 € Single-Error Diagnosis (0 Upload · § 19 UStG)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung) · [390 € 48h-Fix (bis zu 5 Dateien · § 19 UStG)](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · 🔄 [Atlassian Connect EOS `31.01.2027` Hub](https://liebreichsoftware.com/atlassian-connect-eos-migration/) · 🤝 [20% Atlassian Partner Hub](https://liebreichsoftware.com/de/partner/atlassian/) · 🛡️ [Trust Center](https://liebreichsoftware.com/trust/)
 
 [![Install MCP Server in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=liebreich&config=eyJ1cmwiOiJodHRwczovL2xpZWJyZWljaHNvZnR3YXJlLmNvbS9tY3AifQ==)
 [![WCAG 2.2 AA · Liebreich](https://liebreichsoftware.com/api/v1/badge.svg?domain=liebreichsoftware.com&kind=bfsg)](https://liebreichsoftware.com/verify/?domain=liebreichsoftware.com)
@@ -10,8 +10,8 @@
 
 ---
 
-## 1. Public Remote MCP Server, Python SDK & Zero-Dep CLI (`13` Deterministic Tools + Ed25519 Proofs)
-Connect Claude Code, Cursor, VS Code, Windsurf, Python AI agents (**OpenAI Agents SDK, Anthropic Claude, LangChain/LangGraph, CrewAI**), or terminal pipelines directly to **`https://liebreichsoftware.com/mcp`** (Official MCP Registry: `com.liebreichsoftware/compliance@1.4.2`) with zero signup — or provision a **€19 Prepaid Agent Wallet (500 Pro calls = €0.038/call, never expires, 120 req/min)**. Every compliance & enrichment payload carries a deterministic **Ed25519 cryptographic attestation** verifiable offline against [`/.well-known/jwks.json`](https://liebreichsoftware.com/.well-known/jwks.json) or interactively at [`/verify/`](https://liebreichsoftware.com/verify/):
+## 1. Public Remote MCP Server, Python SDK & Zero-Dep CLI (`14` Deterministic Tools + Ed25519 Proofs)
+Connect Claude Code, Cursor, VS Code, Windsurf, Python AI agents (**OpenAI Agents SDK, Anthropic Claude, LangChain/LangGraph, CrewAI**), or terminal pipelines directly to **`https://liebreichsoftware.com/api/v1/mcp`** (Official MCP Registry: `com.liebreichsoftware/compliance@1.4.4`, incl. `explain_en16931_rule` for `26` canonical EN 16931 Auto-Fix rules) with zero signup — or provision a **€19 Prepaid Agent Wallet (500 Pro calls = €0.038/call, never expires, 120 req/min)**. Every compliance & enrichment payload carries a deterministic **Ed25519 cryptographic attestation** verifiable offline against [`/.well-known/jwks.json`](https://liebreichsoftware.com/.well-known/jwks.json) or interactively at [`/verify/`](https://liebreichsoftware.com/verify/):
 
 ```bash
 # Official Zero-Bloat Python SDK + AI Agent Tool Adapters (OpenAI / Anthropic / LangChain / CrewAI)
@@ -30,8 +30,8 @@ npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml   # 100% offline E
 ```
 
 - **Official Python SDK & Agent Tools (`v1.1.2` — offline `liebreich xrechnung-local`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
-- **MCP Server + Node CLI + Ed25519 Verifier (`v1.4.2` — offline `xrechnung-en16931-check`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
-- **Zero-Egress XRechnung 3.0 & EN 16931 CI/CD GitHub Action (`v1.1.2` — Sticky PR Badge, `01.01.2027` Mandate Ready, SARIF 2.1.0):** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action)
+- **MCP Server (`14` Tools) + Node CLI + Ed25519 Verifier (`v1.4.4` — offline `xrechnung-en16931-check`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
+- **Zero-Egress XRechnung 3.0.2 & EN 16931 CI/CD GitHub Action (`v1.2.0` — Sticky PR Badge, `01.01.2027` Mandate Ready, SARIF 2.1.0):** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action)
 - **Standalone Zero-Egress XRechnung / ZUGFeRD CLI (`v1.0.0` — 0 deps, BigInt cents, SARIF 2.1.0 & JUnit XML):** [`Liebreich-Software/xrechnung-cli`](https://github.com/Liebreich-Software/xrechnung-cli) (`npx -y github:Liebreich-Software/xrechnung-cli ./invoice.xml`)
 - **Zero-Dependency PHP 8.1+ / Composer Package (`v1.0.0` — Shopware 6 & WooCommerce, Pure-PHP ZUGFeRD PDF/A-3, SARIF/JUnit):** [`Liebreich-Software/xrechnung-zugferd-php`](https://github.com/Liebreich-Software/xrechnung-zugferd-php) (`composer require liebreich/xrechnung-zugferd-validator`)
 - **Live Browser-RAM XRechnung 3.0.2 & ZUGFeRD 2.3 PDF/A-3 Validator (0 Bytes Upload, `?kanzlei=` White-Label):** [`liebreich-software.github.io/xrechnung-cli/`](https://liebreich-software.github.io/xrechnung-cli/) · [Hub](https://liebreich-software.github.io/)
@@ -65,8 +65,9 @@ Catch German/EU compliance issues directly inside IntelliJ IDEA, WebStorm, PhpSt
 - **[BFSG & WCAG 2.2 AA Live Guard](https://plugins.jetbrains.com/plugin/37130-bfsg--wcag-2-2-aa-live-guard)** — Live accessibility & § 14 BFSG inspection inside your IDE
 - **[NIS2 & DORA Live Compliance Guard](https://plugins.jetbrains.com/plugin/37721-nis2--dora-live-compliance-guard)** — Offline NIS2 (§ 30 BSIG) & EU DORA compliance checks in your IDE
 - **[ZeroLeak Secret & PII Guard](https://plugins.jetbrains.com/plugin/37129-zeroleak-secret--pii-guard)** — Offline secret, token & GDPR PII scanner
-- **KoSIT Validator Report (`XRechnung 3.0.2`, Open-Source KoSIT Validator) (3 Runs · Zero-Storage · Ed25519 Seal):** **[19 € final price (§ 19 UStG, no VAT charged)](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/)** ([Direct Checkout](https://liebreichsoftware.com/tools/de/audit-beauftragen/?paket=kosit-pruefbericht-19))
-- **CI/CD Action, Browser Validators & 48h Sample Fix:** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action) · [XRechnung Error Code Rescue Hub](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [Offline Browser Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/) · [RAM XML/PDF Validator](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [48h E-Invoice Sample Fix + KoSIT Report (€390 final, § 19 UStG)](https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390#rechnungskauf-anfrage)
+- **Free Zero-Storage KoSIT v1.6.3 Browser Auto-Fix (German Server-RAM · up to 6 MB ZUGFeRD PDF / 2 MB XML · `0` disk storage · `26` canonical Auto-Fix rules) & KoSIT Report (`19 €` final price, § 19 UStG):** [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/)
+- **`19 €` Einzelfehler-Diagnose ohne Rechnungs-Upload** *(Endpreis gemäß § 19 UStG, keine USt.-Ausweisung — `0` invoice uploaded)*: [liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung)
+- **`390 €` 48h-Fixpaket** *(bis zu 5 anonymisierte Musterdateien, CI-Check, 30 Tage Regression-Check, Stripe oder B2B-Rechnung · Endpreis gemäß § 19 UStG)*: [DE 48h-Fixpaket](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · [EN Overview](https://liebreichsoftware.com/en/germany-einvoicing-2027-xrechnung-fix/) · [23 German Error-Fix Guides](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [Offline Browser Pre-Check](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-validator/)
 
 ---
 
