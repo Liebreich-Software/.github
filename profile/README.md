@@ -10,9 +10,10 @@
 
 ---
 
-### Live Highlights (`2026-12-26` · Zero-Egress · `§ 19 UStG` Final Prices)
+### Live Highlights (`2026-12-29` · Zero-Egress · `§ 19 UStG` Final Prices)
 | Ecosystem | Live Product | Direct Link |
 |---|---|---|
+| **BFSG Shopify Overlay Benchmark `2027`** | **Open CC-BY-4.0 Ed25519 Study**: `44/44` German Shopify stores D/F (`6.8/100` avg), `4/4` Shopify & `7/7` D2C overlay stores = **`0.0/100 (F)`** | [GitHub Dataset + Verifier](https://github.com/Liebreich-Software/bfsg-shopify-overlay-benchmark-2027) · [Live Study (DE)](https://liebreichsoftware.com/studien/top-100-shopify-shops-bfsg-overlay-2027/) · [Free Liquid-Diff](https://liebreichsoftware.com/shopify-bfsg/) |
 | **German E-Rechnung `01.01.2027`** | Free KoSIT v1.6.3 Browser Auto-Fix (`6 MB PDF / 2 MB XML`) + **`33` Error-Code & ERP Rescue Checkers** (`DATEV`, `Lexware`, `sevDesk`, `BR-CO-10`, `BR-DE-15/17/23`) | [Try Free](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) · [33 Rescue Tools](https://liebreichsoftware.com/tools/de/xrechnung-fehler/) · [19 € Single-Error](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/#diagnose-ohne-rechnung) · [390 € 48h-Fix](https://liebreichsoftware.com/de/e-rechnung-48h-fix/) · [199 €/Mo CI Gate](https://liebreichsoftware.com/de/e-rechnung-release-gate/portal/) |
 | **Atlassian Forge (`19/19` Live)** | `Runs on Atlassian`, `0` External Egress, `18/19 Free ≤ 10u` (`CyclePulse`: 30d Trial) · Connect EOS `31.01.2027` | [19/19 Browser Sandboxes](https://liebreichsoftware.com/demo/) · [A4 CISO Sheet](https://liebreichsoftware.com/de/atlassian-freigabe/) · [20% Partner Calc](https://liebreichsoftware.com/partner/atlassian/#partner-rechner) · [Connect EOS Matrix](https://liebreichsoftware.com/apps/connect-eos-2027-forge-migration/) |
 | **JetBrains IDE (`7/7` · Pro `v2027.2.x` / Lite `v1.0.x`)** | Zero-Egress `ZeroLeak`, `BFSG/WCAG 2.2`, `XRechnung 3.0.2`, `NIS2/DORA` (Pro + Free Lite) | [All 7 Plugins](https://liebreichsoftware.com/apps/jetbrains/) |
@@ -46,8 +47,8 @@ npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml   # 100% offline E
 - **Zero-Dependency PHP 8.1+ / Composer Package (`v1.0.1` — Shopware 6 & WooCommerce, Pure-PHP ZUGFeRD PDF/A-3, SARIF/JUnit):** [`Liebreich-Software/xrechnung-zugferd-php`](https://github.com/Liebreich-Software/xrechnung-zugferd-php) (`composer require liebreich/xrechnung-zugferd-validator`)
 - **Live Browser-RAM XRechnung 3.0.2 & ZUGFeRD 2.3 PDF/A-3 Validator (0 Bytes Upload, `?kanzlei=` White-Label):** [`liebreich-software.github.io/xrechnung-cli/`](https://liebreich-software.github.io/xrechnung-cli/) · [Hub](https://liebreich-software.github.io/)
 - **VS Code / Cursor / Windsurf Zero-Egress Compliance Extensions (`3` `.vsix` — XRechnung 2027, BFSG/WCAG 2.2 AA, NIS2/DORA):** [`Liebreich-Software/vscode-eu-compliance-extensions`](https://github.com/Liebreich-Software/vscode-eu-compliance-extensions)
-- **CI/CD GitHub Action Gate (`v1.3.0` — Ed25519 Proof Artifacts):** [`Liebreich-Software/eu-compliance-action@v1`](https://github.com/Liebreich-Software/eu-compliance-action)
-- **Open Research Datasets (190 Audited German Corporations & Banks, CC-BY-4.0):** [`Liebreich-Software/german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks)
+- **CI/CD GitHub Action Gate (`v2.0.0` — Ed25519 Proof Artifacts):** [`Liebreich-Software/eu-compliance-action@v2.0.0`](https://github.com/Liebreich-Software/eu-compliance-action)
+- **Open Research Datasets (CC-BY-4.0, Ed25519-Signed):** [`bfsg-shopify-overlay-benchmark-2027`](https://github.com/Liebreich-Software/bfsg-shopify-overlay-benchmark-2027) (100 German D2C/Shopify stores, `4/4` Shopify & `7/7` D2C overlay = `0/100`) · [`german-corporate-compliance-benchmarks`](https://github.com/Liebreich-Software/german-corporate-compliance-benchmarks) (190 DAX/MDAX/Banks/Shops)
 
 ---
 
