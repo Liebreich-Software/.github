@@ -19,7 +19,7 @@
 | **BFSG Shopify Overlay Benchmark `2027`** | **Open CC-BY-4.0 Ed25519 Study**: `44/44` German Shopify stores D/F (`6.8/100` avg), `4/4` Shopify & `7/7` D2C overlay stores = **`0.0/100 (F)`** | [GitHub Dataset + Verifier](https://github.com/Liebreich-Software/bfsg-shopify-overlay-benchmark-2027) · [Live Study (DE)](https://liebreichsoftware.com/studien/top-100-shopify-shops-bfsg-overlay-2027/) · [Free Liquid-Diff](https://liebreichsoftware.com/shopify-bfsg/) |
 | **Atlassian Forge (`19/19` Live)** | `Runs on Atlassian`, `0` External Egress, **`19/19` Free ≤ 10u** · Connect EOS `31.01.2027` | [19/19 Browser Sandboxes](https://liebreichsoftware.com/demo/) · [A4 CISO Sheet](https://liebreichsoftware.com/de/atlassian-freigabe/) · [20% Partner Calc](https://liebreichsoftware.com/partner/atlassian/#partner-rechner) · [Connect EOS Matrix](https://liebreichsoftware.com/apps/connect-eos-2027-forge-migration/) |
 | **JetBrains IDE (`8/8` Live)** | Zero-Egress `ZeroLeak`, `BFSG/WCAG 2.2`, `XRechnung 3.0.2`, `NIS2/DORA` & `dbt Studio` | [All 8 Plugins](https://liebreichsoftware.com/apps/jetbrains/) |
-| **MCP / npm / PyPI / Trust** | `liebreich-mcp-compliance@1.4.6` (`15` tools) · `liebreich==1.1.5` · VPAT 2.5 · Live Status | [Agents & MCP](https://liebreichsoftware.com/agents/) · [VPAT 2.5](https://liebreichsoftware.com/trust/vpat/) · [Status](https://liebreichsoftware.com/status/) |
+| **MCP / npm / PyPI / Trust** | `liebreich-mcp-compliance@1.5.0` (`15` tools) · `liebreich==1.2.0` · VPAT 2.5 · Live Status | [Agents & MCP](https://liebreichsoftware.com/agents/) · [VPAT 2.5](https://liebreichsoftware.com/trust/vpat/) · [Status](https://liebreichsoftware.com/status/) |
 
 ---
 
@@ -43,7 +43,7 @@ npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml   # 100% offline E
 ```
 
 - **Official Python SDK & Agent Tools (`v1.1.2` — offline `liebreich xrechnung-local`):** [`Liebreich-Software/liebreich-python`](https://github.com/Liebreich-Software/liebreich-python)
-- **MCP Server (`15` Tools) + Node CLI + Ed25519 Verifier (`v1.4.6` — offline `xrechnung-en16931-check`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
+- **MCP Server (`15` Tools) + Node CLI + Ed25519 Verifier (`v1.5.0` — offline `xrechnung-en16931-check`):** [`Liebreich-Software/liebreich-mcp-compliance`](https://github.com/Liebreich-Software/liebreich-mcp-compliance)
 - **Zero-Egress EU CRA & AI Act GitHub Action (`v1.0.0` — 90d vs 10yr Annex VII Gap, Offline CISA KEV/EUVD, SARIF 2.1.0 & Ed25519 Verifier):** [`Liebreich-Software/cra-vault-action@v1`](https://github.com/Liebreich-Software/cra-vault-action)
 - **Zero-Egress XRechnung 3.0.2 & EN 16931 CI/CD GitHub Action (`v1.2.6` — Sticky PR Badge, `01.01.2027` Mandate Ready, SARIF 2.1.0):** [`Liebreich-Software/xrechnung-en16931-action@v1`](https://github.com/Liebreich-Software/xrechnung-en16931-action)
 - **VS Code / Cursor / Windsurf Zero-Login Extensions (Direct `.vsix` `v1.0.0` Releases):** [`vscode-sbom-cra-guard`](https://github.com/Liebreich-Software/vscode-sbom-cra-guard) (Offline SBOM/KEV/CRA Guard) · [`vscode-localrest`](https://github.com/Liebreich-Software/vscode-localrest) (Zero-Login Git-Native API Client + [Live Thunder-JSON Browser Converter](https://liebreichsoftware.com/apps/localrest/))
